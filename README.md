@@ -4,6 +4,8 @@ A VR mod for **The Witcher 3: Wild Hunt** (Steam, game version 5.02, the DirectX
 
 **This is a pre-alpha.** It is an early test build, published as it is. It has been played on two computers (a desktop and a laptop, NVIDIA cards) with one headset (Meta Quest 3 connected to the PC). Other headsets, other OpenXR runtimes, other video cards and other copies of the game have not been tried. Expect faults.
 
+> **Not every mechanic of the game is done yet. You will most likely not be able to finish the game with this build.** Play it to try VR in The Witcher 3, not for a full playthrough.
+
 The source code is not published yet.
 
 ## What it does
@@ -52,6 +54,10 @@ Windows may warn about the installer (a PowerShell script), and an antivirus may
 ## If something is wrong
 
 The mod writes what it did to `bin\x64_dx12\W3VR-Bootstrap.log` in the game's folder. Open an [issue](../../issues) and say what you saw, on what headset and video card. Look through the log before attaching it: it names your Windows folders, your video card and your headset.
+
+## Credits
+
+- **[tig3rmast3r](https://github.com/tig3rmast3r)** — his [Witcher 3 VR mod](https://github.com/tig3rmast3r/witcher3-vr) (0.9.8v2, MIT licence). Each eye drawn with its own asymmetric projection was done after his findings for patch 4.04 and brought to 5.02 here.
 
 ## Legal
 
