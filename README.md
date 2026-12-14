@@ -46,9 +46,6 @@ Windows may warn about the installer (a PowerShell script), and an antivirus may
 ## Known faults
 
 - People's bodies can jerk for a moment while your head is held still.
-- The picture rate falls on a laptop.
-- Things that move smear in the right eye unless anti-aliasing is DLSS with "DLSS for each eye" on (Options > VR).
-- If the headset loses the controllers, nothing can be done until they are back.
 - Not tried together with any other mod.
 - Some of the latest changes have not been looked at in a headset yet; the notes at the top of `START-HERE.txt` say which.
 
