@@ -64,3 +64,11 @@ The mod writes what it did to `bin\x64_dx12\W3VR-Bootstrap.log` in the game's fo
 Not affiliated with, endorsed or supported by CD PROJEKT RED. The Witcher is a trademark of CD PROJEKT S.A. You need your own copy of the game.
 
 No licence has been chosen for this project yet: all rights are reserved by the author; you may download the archive and use it to play. `THIRD-PARTY-NOTICES.txt` in the archive lists what else is inside (the OpenXR loader, a private Python runtime the installer uses) and says exactly what of the game is in it.
+
+## Support
+
+If you enjoy the mod, you can support me on Ko-fi:
+
+Support me on Ko-fi
+
+https://ko-fi.com/castletroy
